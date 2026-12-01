@@ -6,7 +6,7 @@ For setup instructions, please see the [Fabric Documentation page](https://docs.
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Praxis Arcana is licensed under the [MIT License](LICENSE). Feel free to use, modify, and distribute it in your own projects and modpacks, provided that you include the original copyright and license notice.
 
 ## Animation
 **assets**:
