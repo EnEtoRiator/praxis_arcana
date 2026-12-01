@@ -1,0 +1,18 @@
+{
+  "type": "start",
+  "icon": "minecraft:compass",
+  "x": 0,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:terra": 2,
+    "praxis_arcana:cognitio": 2
+  },
+  "connections": [
+    "blade_path/tempered_edge",
+    "bastion_path/iron_bulwark",
+    "vitality_path/verdant_pulse",
+    "geomancy_path/stonebreaker",
+    "arcana_path/keen_mind",
+    "void_path/shadow_step"
+  ]
+}

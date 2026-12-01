@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 43520,
+  "buffs": {
+    "praxis_arcana:aspect_gain": "30%"
+  },
+  "debuffs": {
+    "praxis_arcana:attack_damage": 1.5
+  }
+}

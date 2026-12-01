@@ -1,0 +1,8 @@
+{
+  "blocks": {
+    "minecraft:magma_block": 0.35
+  },
+  "entities": {
+    "minecraft:blaze": 0.85
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:emerald",
+  "x": -395,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:terra": 35,
+    "praxis_arcana:metallum": 20
+  },
+  "connections": [
+    "geomancy_path/prospector_greed_doctrine",
+    "geomancy_path/architect_reach_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:terra",
+      "praxis_arcana:avaritia",
+      "praxis_arcana:acedia"
+    ],
+    "bonus_multiplier": 0.35
+  }
+}

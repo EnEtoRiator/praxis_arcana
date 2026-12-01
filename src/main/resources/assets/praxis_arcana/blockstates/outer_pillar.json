@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "praxis_arcana:block/outer_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "praxis_arcana:block/outer_pillar"
+    },
+    "axis=z": {
+      "model": "praxis_arcana:block/outer_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

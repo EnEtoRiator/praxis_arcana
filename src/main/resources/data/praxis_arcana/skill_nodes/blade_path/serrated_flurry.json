@@ -1,0 +1,16 @@
+{
+  "type": "common",
+  "icon": "minecraft:flint",
+  "x": 181,
+  "y": -59,
+  "cost": {
+    "praxis_arcana:telum": 6,
+    "praxis_arcana:aer": 4
+  },
+  "connections": [
+    "praxis_arcana:blade_path/tempered_edge"
+  ],
+  "modifiers": {
+    "praxis_arcana:sweeping_damage_ratio": 0.15
+  }
+}

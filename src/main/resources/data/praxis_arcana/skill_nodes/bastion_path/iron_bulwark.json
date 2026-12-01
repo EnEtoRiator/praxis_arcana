@@ -1,0 +1,14 @@
+{
+  "type": "common",
+  "icon": "minecraft:iron_chestplate",
+  "x": 58,
+  "y": 100,
+  "cost": {
+    "praxis_arcana:metallum": 8,
+    "praxis_arcana:tutamen": 4
+  },
+  "connections": ["bastion_path/steadfast_stance"],
+  "modifiers": {
+    "praxis_arcana:armor": 2.0
+  }
+}

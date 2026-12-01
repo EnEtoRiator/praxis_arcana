@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "praxis_arcana:item/gem_crude",
+      "tints": [
+        {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": 16777215
+        }
+      ]
+    },
+    "cases": [
+      {
+        "when": "crude",
+        "model": {
+          "type": "minecraft:model",
+          "model": "praxis_arcana:item/gem_crude",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "faceted",
+        "model": {
+          "type": "minecraft:model",
+          "model": "praxis_arcana:item/gem_faceted",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "jeweled",
+        "model": {
+          "type": "minecraft:model",
+          "model": "praxis_arcana:item/gem_jeweled",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

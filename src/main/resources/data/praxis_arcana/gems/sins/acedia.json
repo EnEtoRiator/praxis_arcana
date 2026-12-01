@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 4482166,
+  "buffs": {
+    "praxis_arcana:mining_efficiency": 5.0
+  },
+  "debuffs": {
+    "praxis_arcana:attack_speed": "15%"
+  }
+}

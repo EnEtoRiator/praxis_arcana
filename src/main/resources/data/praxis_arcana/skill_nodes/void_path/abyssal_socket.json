@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:ender_eye",
+  "x": 198,
+  "y": -342,
+  "cost": {
+    "praxis_arcana:alienis": 8,
+    "praxis_arcana:mortuus": 6
+  },
+  "connections": [
+    "void_path/void_channeler_doctrine",
+    "void_path/abyssal_clarity_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:perditio",
+      "praxis_arcana:superbia",
+      "praxis_arcana:ira"
+    ],
+    "bonus_multiplier": 0.40
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "common",
+  "icon": "minecraft:ender_pearl",
+  "x": 58,
+  "y": -100,
+  "cost": {
+    "praxis_arcana:iter": 6,
+    "praxis_arcana:tenebrae": 2
+  },
+  "connections": ["void_path/rift_acclimation"],
+  "modifiers": {
+    "praxis_arcana:movement_speed": "6%",
+    "praxis_arcana:void_resistance": "6%"
+  }
+}

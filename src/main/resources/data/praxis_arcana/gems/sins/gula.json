@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 8930338,
+  "buffs": {
+    "praxis_arcana:max_health": 6.0
+  },
+  "debuffs": {
+    "praxis_arcana:movement_speed": "12%"
+  }
+}

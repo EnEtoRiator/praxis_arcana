@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:honey_bottle",
+  "x": -227,
+  "y": 219,
+  "cost": {
+    "praxis_arcana:herba": 18,
+    "praxis_arcana:sano": 7
+  },
+  "connections": [
+    "praxis_arcana:vitality_path/alchemical_infusion"
+  ],
+  "modifiers": {
+    "praxis_arcana:max_health": 3.0,
+    "praxis_arcana:potion_preserve_chance": "10%"
+  }
+}

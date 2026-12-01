@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:golden_axe",
+  "x": 303,
+  "y": 87,
+  "cost": {
+    "praxis_arcana:telum": 12,
+    "praxis_arcana:perditio": 6
+  },
+  "connections": [
+    "praxis_arcana:blade_path/crimson_tempo"
+  ],
+  "modifiers": {
+    "praxis_arcana:armor_penetration": "8%",
+    "praxis_arcana:crit_damage": "15%"
+  }
+}

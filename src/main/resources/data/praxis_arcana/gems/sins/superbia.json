@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 11141290,
+  "buffs": {
+    "praxis_arcana:armor": 4.0
+  },
+  "debuffs": {
+    "praxis_arcana:movement_speed": "10%"
+  }
+}

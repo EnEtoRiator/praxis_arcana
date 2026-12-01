@@ -1,0 +1,14 @@
+{
+  "type": "common",
+  "icon": "minecraft:apple",
+  "x": -58,
+  "y": 100,
+  "cost": {
+    "praxis_arcana:herba": 8,
+    "praxis_arcana:victus": 4
+  },
+  "connections": ["vitality_path/alchemical_infusion"],
+  "modifiers": {
+    "praxis_arcana:max_health": 2.0
+  }
+}

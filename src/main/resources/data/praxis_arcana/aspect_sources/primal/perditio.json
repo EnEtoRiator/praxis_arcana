@@ -1,0 +1,9 @@
+{
+  "blocks": {
+    "minecraft:gravel": 0.18,
+    "minecraft:obsidian": 0.8
+  },
+  "entities": {
+    "minecraft:creeper": 0.5
+  }
+}

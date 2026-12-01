@@ -1,0 +1,15 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:diamond_pickaxe",
+  "x": -245,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:terra": 22,
+    "praxis_arcana:perfodio": 8
+  },
+  "connections": ["geomancy_path/earth_socket"],
+  "modifiers": {
+    "praxis_arcana:mining_efficiency": 3.0,
+    "praxis_arcana:block_reach": 0.5
+  }
+}

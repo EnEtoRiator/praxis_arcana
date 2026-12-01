@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:dragon_breath",
+  "x": -379,
+  "y": 392,
+  "mutex_group": "vitality_doctrine",
+  "cost": {
+    "praxis_arcana:herba": 60,
+    "praxis_arcana:aqua": 25,
+    "praxis_arcana:sano": 15
+  },
+  "modifiers": {
+    "praxis_arcana:potion_duration": "35%",
+    "praxis_arcana:potion_preserve_chance": "20%",
+    "praxis_arcana:dodge_chance": "8%"
+  }
+}

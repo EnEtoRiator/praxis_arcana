@@ -1,0 +1,51 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 3,
+              "weight": 12
+            },
+            {
+              "type": "minecraft:endermite",
+              "count": 2,
+              "weight": 5
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/fog_color": "#120824",
+    "minecraft:visual/sky_color": "#070312"
+  },
+  "carvers": [],
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#231942"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "praxis_arcana:outer_ruined_pillar",
+      "praxis_arcana:outer_ruined_pillar"
+    ],
+    [],
+    [
+      "praxis_arcana:erebium_ore",
+      "praxis_arcana:erebium_ore",
+      "praxis_arcana:rift_vein",
+      "praxis_arcana:dense_rift_vein",
+      "praxis_arcana:dense_rift_vein"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": -0.6
+}

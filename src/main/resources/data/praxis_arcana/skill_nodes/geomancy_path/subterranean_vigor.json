@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:prismarine_shard",
+  "x": -303,
+  "y": -87,
+  "cost": {
+    "praxis_arcana:perfodio": 12,
+    "praxis_arcana:aqua": 10
+  },
+  "connections": [
+    "praxis_arcana:geomancy_path/deep_vein_sense"
+  ],
+  "modifiers": {
+    "praxis_arcana:submerged_mining_speed": 0.35,
+    "praxis_arcana:block_break_speed": "10%"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:diamond_axe",
+  "x": 528,
+  "y": 132,
+  "mutex_group": "blade_doctrine",
+  "cost": {
+    "praxis_arcana:metallum": 55,
+    "praxis_arcana:telum": 28,
+    "praxis_arcana:ignis": 12
+  },
+  "modifiers": {
+    "praxis_arcana:crit_chance": "12%",
+    "praxis_arcana:crit_damage": "35%",
+    "praxis_arcana:armor_penetration": "15%"
+  }
+}

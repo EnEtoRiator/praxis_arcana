@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "praxis_arcana:item/gem_faceted"
+  }
+}

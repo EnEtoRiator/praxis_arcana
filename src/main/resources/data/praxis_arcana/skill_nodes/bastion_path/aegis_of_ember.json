@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:magma_cream",
+  "x": 76,
+  "y": 306,
+  "cost": {
+    "praxis_arcana:tutamen": 12,
+    "praxis_arcana:ignis": 6
+  },
+  "connections": [
+    "praxis_arcana:bastion_path/steadfast_stance"
+  ],
+  "modifiers": {
+    "praxis_arcana:burning_time": "-25%",
+    "praxis_arcana:explosion_knockback_resistance": 0.2
+  }
+}

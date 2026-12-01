@@ -1,0 +1,15 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:blaze_powder",
+  "x": 245,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:telum": 9,
+    "praxis_arcana:ignis": 5
+  },
+  "connections": ["blade_path/ember_socket"],
+  "modifiers": {
+    "praxis_arcana:attack_speed": "10%",
+    "praxis_arcana:crit_chance": "5%"
+  }
+}

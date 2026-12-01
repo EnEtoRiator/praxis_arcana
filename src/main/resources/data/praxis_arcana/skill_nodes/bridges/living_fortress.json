@@ -1,0 +1,19 @@
+{
+  "type": "rare",
+  "icon": "minecraft:turtle_helmet",
+  "x": 0,
+  "y": 245,
+  "cost": {
+    "praxis_arcana:tutamen": 10,
+    "praxis_arcana:victus": 10,
+    "praxis_arcana:terra": 20
+  },
+  "connections": [
+    "praxis_arcana:bastion_path/steadfast_stance",
+    "praxis_arcana:vitality_path/alchemical_infusion"
+  ],
+  "modifiers": {
+    "praxis_arcana:max_health": 4.0,
+    "praxis_arcana:physical_resistance": "6%"
+  }
+}

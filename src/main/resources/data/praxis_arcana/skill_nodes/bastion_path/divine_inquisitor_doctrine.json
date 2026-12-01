@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:golden_sword",
+  "x": 379,
+  "y": 392,
+  "mutex_group": "bastion_doctrine",
+  "cost": {
+    "praxis_arcana:lux": 16,
+    "praxis_arcana:ordo": 16,
+    "praxis_arcana:tutamen": 24
+  },
+  "modifiers": {
+    "praxis_arcana:divine_inquisitor": 1.0,
+    "praxis_arcana:divine_damage": "20%"
+  }
+}

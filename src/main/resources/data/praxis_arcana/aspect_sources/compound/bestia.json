@@ -1,0 +1,7 @@
+{
+  "entities": {
+    "minecraft:spider": 0.4,
+    "minecraft:creeper": 0.4,
+    "minecraft:pillager": 0.55
+  }
+}

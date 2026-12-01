@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:beacon",
+  "x": -150,
+  "y": -524,
+  "mutex_group": "arcana_doctrine",
+  "cost": {
+    "praxis_arcana:cognitio": 30,
+    "praxis_arcana:auram": 16,
+    "praxis_arcana:ordo": 14
+  },
+  "modifiers": {
+    "praxis_arcana:resonance_bonus": "25%",
+    "praxis_arcana:aspect_gain": "15%",
+    "praxis_arcana:cooldown_reduction": "12%"
+  }
+}

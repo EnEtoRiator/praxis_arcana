@@ -1,0 +1,19 @@
+{
+  "type": "rare",
+  "icon": "minecraft:spectral_arrow",
+  "x": 212,
+  "y": -123,
+  "cost": {
+    "praxis_arcana:telum": 10,
+    "praxis_arcana:tenebrae": 6,
+    "praxis_arcana:iter": 10
+  },
+  "connections": [
+    "praxis_arcana:void_path/rift_acclimation",
+    "praxis_arcana:blade_path/crimson_tempo"
+  ],
+  "modifiers": {
+    "praxis_arcana:crit_chance": "6%",
+    "praxis_arcana:dodge_chance": "5%"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 16755200,
+  "buffs": {
+    "praxis_arcana:luck": 2.0
+  },
+  "debuffs": {
+    "praxis_arcana:max_health": 4.0
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "type": "praxis_arcana:outer_lands",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "praxis_arcana:outer_lands",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "praxis_arcana:shattered_expanse",
+          "parameters": {
+            "continentalness": [-1.0, 1.0],
+            "depth": 0.0,
+            "erosion": [-1.0, 1.0],
+            "humidity": [-1.0, 1.0],
+            "offset": 0.0,
+            "temperature": [-0.35, 0.35],
+            "weirdness": [-1.0, 1.0]
+          }
+        },
+        {
+          "biome": "praxis_arcana:obsidian_bastion",
+          "parameters": {
+            "continentalness": [-1.0, 1.0],
+            "depth": 0.0,
+            "erosion": [-1.0, 1.0],
+            "humidity": [-1.0, 1.0],
+            "offset": 0.0,
+            "temperature": [-1.0, -0.35],
+            "weirdness": [-1.0, 1.0]
+          }
+        },
+        {
+          "biome": "praxis_arcana:ashen_dunes",
+          "parameters": {
+            "continentalness": [-1.0, 1.0],
+            "depth": 0.0,
+            "erosion": [-1.0, 1.0],
+            "humidity": [-1.0, 1.0],
+            "offset": 0.0,
+            "temperature": [0.35, 1.0],
+            "weirdness": [-1.0, 1.0]
+          }
+        }
+      ]
+    }
+  }
+}

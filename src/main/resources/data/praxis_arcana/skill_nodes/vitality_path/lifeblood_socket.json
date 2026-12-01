@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:glistering_melon_slice",
+  "x": -198,
+  "y": 342,
+  "cost": {
+    "praxis_arcana:sano": 8,
+    "praxis_arcana:aqua": 12
+  },
+  "connections": [
+    "vitality_path/sanguine_feast_doctrine",
+    "vitality_path/elixir_master_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:aqua",
+      "praxis_arcana:gula",
+      "praxis_arcana:luxuria"
+    ],
+    "bonus_multiplier": 0.35
+  }
+}

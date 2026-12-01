@@ -1,0 +1,25 @@
+{
+	"required": true,
+	"package": "ru.enetoriator.praxis_arcana.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ResultSlotMixin",
+		"FurnaceResultSlotMixin",
+		"EnchantmentMenuMixin",
+		"MerchantResultSlotMixin",
+		"LivingEntityUseMixin",
+		"LootContainerMixin",
+		"LivingEntityAttributesMixin",
+		"LivingEntityCombatMixin",
+		"LivingEntityEffectMixin",
+		"PlayerExperienceMixin",
+		"ServerItemCooldownsAccessor",
+		"ItemCooldownsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

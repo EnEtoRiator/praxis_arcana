@@ -1,0 +1,17 @@
+{
+  "type": "common",
+  "icon": "minecraft:feather",
+  "x": -181,
+  "y": 59,
+  "cost": {
+    "praxis_arcana:terra": 12,
+    "praxis_arcana:iter": 6
+  },
+  "connections": [
+    "praxis_arcana:geomancy_path/stonebreaker"
+  ],
+  "modifiers": {
+    "praxis_arcana:safe_fall_distance": 2.0,
+    "praxis_arcana:step_height": 0.5
+  }
+}

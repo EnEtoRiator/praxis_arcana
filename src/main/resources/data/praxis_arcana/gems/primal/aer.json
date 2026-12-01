@@ -1,0 +1,7 @@
+{
+  "category": "primal",
+  "color": 16777045,
+  "buffs": {
+    "praxis_arcana:movement_speed": "12%"
+  }
+}

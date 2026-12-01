@@ -1,0 +1,17 @@
+{
+  "type": "common",
+  "icon": "minecraft:phantom_membrane",
+  "x": 40,
+  "y": -186,
+  "cost": {
+    "praxis_arcana:iter": 8,
+    "praxis_arcana:aer": 5
+  },
+  "connections": [
+    "praxis_arcana:void_path/shadow_step"
+  ],
+  "modifiers": {
+    "praxis_arcana:dodge_chance": "4%",
+    "praxis_arcana:sneaking_speed": 0.15
+  }
+}

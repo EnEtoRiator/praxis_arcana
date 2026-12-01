@@ -1,0 +1,16 @@
+{
+  "type": "common",
+  "icon": "minecraft:experience_bottle",
+  "x": -141,
+  "y": -127,
+  "cost": {
+    "praxis_arcana:cognitio": 8,
+    "praxis_arcana:ordo": 4
+  },
+  "connections": [
+    "praxis_arcana:arcana_path/keen_mind"
+  ],
+  "modifiers": {
+    "praxis_arcana:experience_bonus": "12%"
+  }
+}

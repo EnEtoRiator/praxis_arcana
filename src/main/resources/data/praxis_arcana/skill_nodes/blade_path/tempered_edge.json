@@ -1,0 +1,14 @@
+{
+  "type": "common",
+  "icon": "minecraft:iron_sword",
+  "x": 115,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:metallum": 8,
+    "praxis_arcana:telum": 4
+  },
+  "connections": ["blade_path/crimson_tempo"],
+  "modifiers": {
+    "praxis_arcana:physical_damage": "8%"
+  }
+}

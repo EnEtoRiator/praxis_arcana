@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:fermented_spider_eye",
+  "x": 227,
+  "y": -219,
+  "cost": {
+    "praxis_arcana:perditio": 12,
+    "praxis_arcana:alienis": 6
+  },
+  "connections": [
+    "praxis_arcana:void_path/rift_acclimation"
+  ],
+  "modifiers": {
+    "praxis_arcana:void_damage": "10%",
+    "praxis_arcana:armor_penetration": "6%"
+  }
+}

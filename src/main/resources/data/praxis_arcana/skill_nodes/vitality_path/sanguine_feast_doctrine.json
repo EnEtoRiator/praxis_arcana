@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:golden_apple",
+  "x": -150,
+  "y": 524,
+  "mutex_group": "vitality_doctrine",
+  "cost": {
+    "praxis_arcana:victus": 30,
+    "praxis_arcana:corpus": 16,
+    "praxis_arcana:sano": 14
+  },
+  "modifiers": {
+    "praxis_arcana:lifesteal": "8%",
+    "praxis_arcana:max_health": 6.0
+  }
+}

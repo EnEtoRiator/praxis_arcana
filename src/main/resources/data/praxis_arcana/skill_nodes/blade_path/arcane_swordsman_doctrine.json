@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:netherite_sword",
+  "x": 528,
+  "y": -132,
+  "mutex_group": "blade_doctrine",
+  "cost": {
+    "praxis_arcana:ignis": 16,
+    "praxis_arcana:praecantatio": 14,
+    "praxis_arcana:telum": 25
+  },
+  "modifiers": {
+    "praxis_arcana:arcane_swordsman": 1.0,
+    "praxis_arcana:magic_damage": "18%"
+  }
+}

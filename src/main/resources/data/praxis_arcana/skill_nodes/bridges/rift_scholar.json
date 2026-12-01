@@ -1,0 +1,19 @@
+{
+  "type": "rare",
+  "icon": "minecraft:amethyst_shard",
+  "x": 0,
+  "y": -245,
+  "cost": {
+    "praxis_arcana:praecantatio": 8,
+    "praxis_arcana:alienis": 6,
+    "praxis_arcana:cognitio": 12
+  },
+  "connections": [
+    "praxis_arcana:arcana_path/harmonic_attunement",
+    "praxis_arcana:void_path/rift_acclimation"
+  ],
+  "modifiers": {
+    "praxis_arcana:magic_damage": "8%",
+    "praxis_arcana:warp_resistance": "10%"
+  }
+}

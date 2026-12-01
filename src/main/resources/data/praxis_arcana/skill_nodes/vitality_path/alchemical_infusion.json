@@ -1,0 +1,15 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:brewing_stand",
+  "x": -123,
+  "y": 212,
+  "cost": {
+    "praxis_arcana:victus": 9,
+    "praxis_arcana:sano": 5
+  },
+  "connections": ["vitality_path/lifeblood_socket"],
+  "modifiers": {
+    "praxis_arcana:max_health": 4.0,
+    "praxis_arcana:potion_duration": "15%"
+  }
+}

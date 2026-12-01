@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "praxis_arcana:block/outer_gem_ore"
+  }
+}

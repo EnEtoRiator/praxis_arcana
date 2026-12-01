@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:netherite_pickaxe",
+  "x": -529,
+  "y": 132,
+  "mutex_group": "geomancy_doctrine",
+  "cost": {
+    "praxis_arcana:terra": 65,
+    "praxis_arcana:metallum": 45,
+    "praxis_arcana:perfodio": 22
+  },
+  "modifiers": {
+    "praxis_arcana:double_ore_chance": "18%",
+    "praxis_arcana:luck": 2.0
+  }
+}

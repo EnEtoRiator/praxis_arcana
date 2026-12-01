@@ -1,0 +1,19 @@
+{
+  "type": "rare",
+  "icon": "minecraft:golden_helmet",
+  "x": 212,
+  "y": 123,
+  "cost": {
+    "praxis_arcana:telum": 10,
+    "praxis_arcana:tutamen": 10,
+    "praxis_arcana:lux": 6
+  },
+  "connections": [
+    "praxis_arcana:blade_path/crimson_tempo",
+    "praxis_arcana:bastion_path/steadfast_stance"
+  ],
+  "modifiers": {
+    "praxis_arcana:divine_damage": "10%",
+    "praxis_arcana:armor": 2.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "common",
+  "icon": "minecraft:book",
+  "x": -58,
+  "y": -100,
+  "cost": {
+    "praxis_arcana:cognitio": 5,
+    "praxis_arcana:praecantatio": 2
+  },
+  "connections": ["arcana_path/harmonic_attunement"],
+  "modifiers": {
+    "praxis_arcana:aspect_gain": "6%"
+  }
+}

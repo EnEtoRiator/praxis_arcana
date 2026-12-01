@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:totem_of_undying",
+  "x": 379,
+  "y": -392,
+  "mutex_group": "void_doctrine",
+  "cost": {
+    "praxis_arcana:tenebrae": 18,
+    "praxis_arcana:mortuus": 14,
+    "praxis_arcana:ordo": 14
+  },
+  "modifiers": {
+    "praxis_arcana:warp_resistance": "25%",
+    "praxis_arcana:void_resistance": "18%",
+    "praxis_arcana:entity_reach": 0.75
+  }
+}

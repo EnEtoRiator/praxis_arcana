@@ -1,0 +1,10 @@
+{
+  "category": "sin",
+  "color": 16733695,
+  "buffs": {
+    "praxis_arcana:attack_speed": "20%"
+  },
+  "debuffs": {
+    "praxis_arcana:armor_toughness": 2.0
+  }
+}

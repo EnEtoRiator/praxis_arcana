@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:echo_shard",
+  "x": 150,
+  "y": -524,
+  "mutex_group": "void_doctrine",
+  "cost": {
+    "praxis_arcana:alienis": 18,
+    "praxis_arcana:vitium": 16,
+    "praxis_arcana:mortuus": 14
+  },
+  "modifiers": {
+    "praxis_arcana:void_channeler": 1.0,
+    "praxis_arcana:void_damage": "22%"
+  }
+}

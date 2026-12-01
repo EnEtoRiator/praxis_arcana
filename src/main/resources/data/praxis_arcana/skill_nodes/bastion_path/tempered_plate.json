@@ -1,0 +1,16 @@
+{
+  "type": "common",
+  "icon": "minecraft:iron_ingot",
+  "x": 141,
+  "y": 127,
+  "cost": {
+    "praxis_arcana:metallum": 12,
+    "praxis_arcana:tutamen": 5
+  },
+  "connections": [
+    "praxis_arcana:bastion_path/iron_bulwark"
+  ],
+  "modifiers": {
+    "praxis_arcana:armor_toughness": 1.5
+  }
+}

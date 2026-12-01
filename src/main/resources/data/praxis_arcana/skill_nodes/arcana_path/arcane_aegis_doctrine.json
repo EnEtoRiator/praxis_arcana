@@ -1,0 +1,16 @@
+{
+  "type": "legendary",
+  "icon": "minecraft:enchanted_book",
+  "x": -379,
+  "y": -392,
+  "mutex_group": "arcana_doctrine",
+  "cost": {
+    "praxis_arcana:praecantatio": 18,
+    "praxis_arcana:cognitio": 28,
+    "praxis_arcana:auram": 15
+  },
+  "modifiers": {
+    "praxis_arcana:arcane_aegis": 1.0,
+    "praxis_arcana:magic_resistance": "20%"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:netherite_chestplate",
+  "x": 150,
+  "y": 524,
+  "mutex_group": "bastion_doctrine",
+  "cost": {
+    "praxis_arcana:metallum": 60,
+    "praxis_arcana:tutamen": 28,
+    "praxis_arcana:ordo": 12
+  },
+  "modifiers": {
+    "praxis_arcana:armor": 5.0,
+    "praxis_arcana:armor_toughness": 3.0,
+    "praxis_arcana:physical_resistance": "14%"
+  }
+}

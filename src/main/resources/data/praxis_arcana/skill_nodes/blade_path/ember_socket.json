@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:fire_charge",
+  "x": 395,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:ignis": 8,
+    "praxis_arcana:potentia": 8
+  },
+  "connections": [
+    "blade_path/arcane_swordsman_doctrine",
+    "blade_path/crimson_reaper_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:ignis",
+      "praxis_arcana:ira",
+      "praxis_arcana:aer"
+    ],
+    "bonus_multiplier": 0.35
+  }
+}

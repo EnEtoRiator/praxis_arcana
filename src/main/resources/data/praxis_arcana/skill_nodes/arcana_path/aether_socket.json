@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:nether_star",
+  "x": -198,
+  "y": -342,
+  "cost": {
+    "praxis_arcana:praecantatio": 8,
+    "praxis_arcana:auram": 8
+  },
+  "connections": [
+    "arcana_path/arcane_aegis_doctrine",
+    "arcana_path/grand_resonator_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:ordo",
+      "praxis_arcana:aer",
+      "praxis_arcana:invidia"
+    ],
+    "bonus_multiplier": 0.40
+  }
+}

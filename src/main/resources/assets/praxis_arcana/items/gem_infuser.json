@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "praxis_arcana:item/gem_infuser",
+    "model": {
+      "type": "azurelib:azurelib"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:shield",
+  "x": 123,
+  "y": 212,
+  "cost": {
+    "praxis_arcana:tutamen": 9,
+    "praxis_arcana:ordo": 5
+  },
+  "connections": ["bastion_path/radiant_socket"],
+  "modifiers": {
+    "praxis_arcana:knockback_resistance": 0.25,
+    "praxis_arcana:physical_resistance": "8%"
+  }
+}

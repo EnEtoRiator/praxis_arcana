@@ -1,0 +1,11 @@
+{
+  "blocks": {
+    "#minecraft:mineable/pickaxe": 0.15,
+    "#minecraft:mineable/shovel": 0.12,
+    "minecraft:deepslate": {
+      "chance": 0.30,
+      "amount": 1,
+      "max_amount": 2
+    }
+  }
+}

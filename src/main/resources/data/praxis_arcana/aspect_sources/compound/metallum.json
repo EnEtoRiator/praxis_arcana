@@ -1,0 +1,12 @@
+{
+  "blocks": {
+    "#c:ores": {
+      "chance": 1.0,
+      "amount": 1,
+      "allow_silk_touch": false
+    }
+  },
+  "entities": {
+    "minecraft:iron_golem": 1.0
+  }
+}

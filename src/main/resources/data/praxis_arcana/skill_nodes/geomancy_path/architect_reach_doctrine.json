@@ -1,0 +1,17 @@
+{
+  "type": "epic",
+  "icon": "minecraft:scaffolding",
+  "x": -529,
+  "y": -132,
+  "mutex_group": "geomancy_doctrine",
+  "cost": {
+    "praxis_arcana:terra": 60,
+    "praxis_arcana:fabrico": 30,
+    "praxis_arcana:ordo": 14
+  },
+  "modifiers": {
+    "praxis_arcana:block_reach": 1.5,
+    "praxis_arcana:mining_efficiency": 4.0,
+    "praxis_arcana:movement_speed": "10%"
+  }
+}

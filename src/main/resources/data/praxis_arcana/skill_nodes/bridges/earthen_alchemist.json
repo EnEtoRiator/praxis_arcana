@@ -1,0 +1,19 @@
+{
+  "type": "rare",
+  "icon": "minecraft:rabbit_foot",
+  "x": -212,
+  "y": 123,
+  "cost": {
+    "praxis_arcana:herba": 20,
+    "praxis_arcana:terra": 20,
+    "praxis_arcana:sano": 6
+  },
+  "connections": [
+    "praxis_arcana:vitality_path/alchemical_infusion",
+    "praxis_arcana:geomancy_path/deep_vein_sense"
+  ],
+  "modifiers": {
+    "praxis_arcana:luck": 1.5,
+    "praxis_arcana:potion_duration": "15%"
+  }
+}

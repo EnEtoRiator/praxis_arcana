@@ -1,0 +1,14 @@
+{
+  "type": "common",
+  "icon": "minecraft:iron_pickaxe",
+  "x": -115,
+  "y": 0,
+  "cost": {
+    "praxis_arcana:terra": 10,
+    "praxis_arcana:fabrico": 4
+  },
+  "connections": ["geomancy_path/deep_vein_sense"],
+  "modifiers": {
+    "praxis_arcana:mining_efficiency": 1.5
+  }
+}

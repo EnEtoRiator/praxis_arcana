@@ -1,0 +1,15 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:amethyst_cluster",
+  "x": -123,
+  "y": -212,
+  "cost": {
+    "praxis_arcana:cognitio": 10,
+    "praxis_arcana:auram": 5
+  },
+  "connections": ["arcana_path/aether_socket"],
+  "modifiers": {
+    "praxis_arcana:aspect_gain": "10%",
+    "praxis_arcana:experience_bonus": "15%"
+  }
+}

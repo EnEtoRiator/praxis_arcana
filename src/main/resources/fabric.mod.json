@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "praxis_arcana",
+	"version": "${version}",
+	"name": "Praxis Arcana",
+	"description": "Explore the Warp dimension and upgrade your skills in Skill Tree. Infuse Gems and put it at Skill Tree Sockets",
+	"authors": [
+		"EnEtoRiator"
+	],
+	"credits": [
+		"coreqwc - for some sprites"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT-license",
+	"icon": "assets/praxis_arcana/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ru.enetoriator.praxis_arcana.PraxisArcana"
+		],
+		"client": [
+			"ru.enetoriator.praxis_arcana.client.PraxisArcanaClient"
+		],
+		"fabric-datagen": [
+			"ru.enetoriator.praxis_arcana.client.PraxisArcanaDataGenerator"
+		]
+	},
+	"mixins": [
+		"praxis_arcana.mixins.json",
+		{
+			"config": "praxis_arcana.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

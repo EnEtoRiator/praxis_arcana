@@ -1,0 +1,22 @@
+{
+  "type": "socket",
+  "icon": "minecraft:glowstone_dust",
+  "x": 198,
+  "y": 342,
+  "cost": {
+    "praxis_arcana:ordo": 8,
+    "praxis_arcana:lux": 8
+  },
+  "connections": [
+    "bastion_path/divine_inquisitor_doctrine",
+    "bastion_path/unbreakable_citadel_doctrine"
+  ],
+  "socket_resonance": {
+    "gems": [
+      "praxis_arcana:ordo",
+      "praxis_arcana:terra",
+      "praxis_arcana:superbia"
+    ],
+    "bonus_multiplier": 0.35
+  }
+}

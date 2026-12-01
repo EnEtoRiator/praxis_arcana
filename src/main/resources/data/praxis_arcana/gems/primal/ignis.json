@@ -1,0 +1,7 @@
+{
+  "category": "primal",
+  "color": 16733525,
+  "buffs": {
+    "praxis_arcana:attack_damage": 1.5
+  }
+}

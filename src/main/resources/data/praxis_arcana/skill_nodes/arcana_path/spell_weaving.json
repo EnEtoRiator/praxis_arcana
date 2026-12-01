@@ -1,0 +1,17 @@
+{
+  "type": "uncommon",
+  "icon": "minecraft:lapis_lazuli",
+  "x": -76,
+  "y": -306,
+  "cost": {
+    "praxis_arcana:praecantatio": 7,
+    "praxis_arcana:auram": 7
+  },
+  "connections": [
+    "praxis_arcana:arcana_path/harmonic_attunement"
+  ],
+  "modifiers": {
+    "praxis_arcana:cooldown_reduction": "8%",
+    "praxis_arcana:magic_damage": "8%"
+  }
+}
